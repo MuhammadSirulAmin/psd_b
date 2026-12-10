@@ -254,6 +254,7 @@
 
 
 
+<li class="toctree-l1"><a class="reference internal" href="klasifikasi_kerapian_sepatu_knn.html">Klasifikasi Kerapian Penempatan Sepatu Menggunakan K-Nearest Neighbors (KNN)</a></li>
 </ul>
 
     </div>
@@ -1720,7 +1721,7 @@ SO2: 125 observasi
             &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no&quot; /&gt;
             &lt;style&gt;
-                #map_3f0741233546a6dad2f9c9a04566b898 {
+                #map_3fea58e7292f47707a58c3fad61b09b5 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -1978,14 +1979,14 @@ SO2: 125 observasi
 &lt;body&gt;
     
     
-            &lt;div class=&quot;folium-map&quot; id=&quot;map_3f0741233546a6dad2f9c9a04566b898&quot; &gt;&lt;/div&gt;
+            &lt;div class=&quot;folium-map&quot; id=&quot;map_3fea58e7292f47707a58c3fad61b09b5&quot; &gt;&lt;/div&gt;
         
 &lt;/body&gt;
 &lt;script&gt;
     
     
-            var map_3f0741233546a6dad2f9c9a04566b898 = L.map(
-                &quot;map_3f0741233546a6dad2f9c9a04566b898&quot;,
+            var map_3fea58e7292f47707a58c3fad61b09b5 = L.map(
+                &quot;map_3fea58e7292f47707a58c3fad61b09b5&quot;,
                 {
                     center: [-6.9207315, 112.9157185],
                     crs: L.CRS.EPSG3857,
@@ -2002,7 +2003,7 @@ SO2: 125 observasi
 
         
     
-            var tile_layer_249d40989c6db460366a7bf60fbc5337 = L.tileLayer(
+            var tile_layer_60e2379b84578eb4a38240f1910351df = L.tileLayer(
                 &quot;https://tile.openstreetmap.org/{z}/{x}/{y}.png&quot;,
                 {
   &quot;minZoom&quot;: 0,
@@ -2019,17 +2020,17 @@ SO2: 125 observasi
             );
         
     
-            tile_layer_249d40989c6db460366a7bf60fbc5337.addTo(map_3f0741233546a6dad2f9c9a04566b898);
+            tile_layer_60e2379b84578eb4a38240f1910351df.addTo(map_3fea58e7292f47707a58c3fad61b09b5);
         
     
-        function geo_json_c62fcc632db8a4a10fab637d4b66b6c3_styler(feature) {
+        function geo_json_1600a6e411465035957cecc3063d64c6_styler(feature) {
             switch(feature.properties.nama) {
                 default:
                     return {&quot;color&quot;: &quot;#e65100&quot;, &quot;fillColor&quot;: &quot;#ff7800&quot;, &quot;fillOpacity&quot;: 0.3, &quot;weight&quot;: 2.5};
             }
         }
 
-        function geo_json_c62fcc632db8a4a10fab637d4b66b6c3_onEachFeature(feature, layer) {
+        function geo_json_1600a6e411465035957cecc3063d64c6_onEachFeature(feature, layer) {
             (function propagate(parent){
                 if (typeof parent.eachLayer !== &quot;function&quot;) {return;}
                 parent.eachLayer(function (child) {
@@ -2041,23 +2042,23 @@ SO2: 125 observasi
             layer.on({
             });
         };
-        var geo_json_c62fcc632db8a4a10fab637d4b66b6c3 = L.geoJson(null, {
-                onEachFeature: geo_json_c62fcc632db8a4a10fab637d4b66b6c3_onEachFeature,
+        var geo_json_1600a6e411465035957cecc3063d64c6 = L.geoJson(null, {
+                onEachFeature: geo_json_1600a6e411465035957cecc3063d64c6_onEachFeature,
             
-                style: geo_json_c62fcc632db8a4a10fab637d4b66b6c3_styler,
+                style: geo_json_1600a6e411465035957cecc3063d64c6_styler,
             ...{
 }
         });
 
-        function geo_json_c62fcc632db8a4a10fab637d4b66b6c3_add (data) {
-            geo_json_c62fcc632db8a4a10fab637d4b66b6c3
+        function geo_json_1600a6e411465035957cecc3063d64c6_add (data) {
+            geo_json_1600a6e411465035957cecc3063d64c6
                 .addData(data);
         }
-            geo_json_c62fcc632db8a4a10fab637d4b66b6c3_add({&quot;features&quot;: [{&quot;geometry&quot;: {&quot;coordinates&quot;: [[[112.878389, -6.890926], [112.878389, -6.950537], [112.953048, -6.950537], [112.953048, -6.890926], [112.878389, -6.890926]]], &quot;type&quot;: &quot;Polygon&quot;}, &quot;properties&quot;: {&quot;kabupaten&quot;: &quot;Bangkalan&quot;, &quot;nama&quot;: &quot;AOI Klampis&quot;, &quot;provinsi&quot;: &quot;Jawa Timur&quot;, &quot;wilayah&quot;: &quot;Klampis&quot;}, &quot;type&quot;: &quot;Feature&quot;}], &quot;type&quot;: &quot;FeatureCollection&quot;});
+            geo_json_1600a6e411465035957cecc3063d64c6_add({&quot;features&quot;: [{&quot;geometry&quot;: {&quot;coordinates&quot;: [[[112.878389, -6.890926], [112.878389, -6.950537], [112.953048, -6.950537], [112.953048, -6.890926], [112.878389, -6.890926]]], &quot;type&quot;: &quot;Polygon&quot;}, &quot;properties&quot;: {&quot;kabupaten&quot;: &quot;Bangkalan&quot;, &quot;nama&quot;: &quot;AOI Klampis&quot;, &quot;provinsi&quot;: &quot;Jawa Timur&quot;, &quot;wilayah&quot;: &quot;Klampis&quot;}, &quot;type&quot;: &quot;Feature&quot;}], &quot;type&quot;: &quot;FeatureCollection&quot;});
 
         
     
-    geo_json_c62fcc632db8a4a10fab637d4b66b6c3.bindTooltip(
+    geo_json_1600a6e411465035957cecc3063d64c6.bindTooltip(
     function(layer){
     let div = L.DomUtil.create(&#x27;div&#x27;);
     
@@ -2092,34 +2093,34 @@ SO2: 125 observasi
 });
                      
     
-            geo_json_c62fcc632db8a4a10fab637d4b66b6c3.addTo(map_3f0741233546a6dad2f9c9a04566b898);
+            geo_json_1600a6e411465035957cecc3063d64c6.addTo(map_3fea58e7292f47707a58c3fad61b09b5);
         
     
-            var marker_700452ca5b842f90caf2eaad03e07355 = L.marker(
+            var marker_922266a974865fa375196693071f5163 = L.marker(
                 [-6.9207315, 112.9157185],
                 {
 }
-            ).addTo(map_3f0741233546a6dad2f9c9a04566b898);
+            ).addTo(map_3fea58e7292f47707a58c3fad61b09b5);
         
     
-        var popup_5df6164f4e3043c03f63e56f5a8ffa1e = L.popup({
+        var popup_920607b09b5f3949fc6eec1677d9b145 = L.popup({
   &quot;maxWidth&quot;: &quot;100%&quot;,
 });
 
         
             
-                var html_1dd7e8b0e30c4784554374a1708f8e4e = $(`&lt;div id=&quot;html_1dd7e8b0e30c4784554374a1708f8e4e&quot; style=&quot;width: 100.0%; height: 100.0%;&quot;&gt;Wilayah Klampis, Kabupaten Bangkalan, Jawa Timur&lt;/div&gt;`)[0];
-                popup_5df6164f4e3043c03f63e56f5a8ffa1e.setContent(html_1dd7e8b0e30c4784554374a1708f8e4e);
+                var html_c9404c5d45223b799974e06fff287be9 = $(`&lt;div id=&quot;html_c9404c5d45223b799974e06fff287be9&quot; style=&quot;width: 100.0%; height: 100.0%;&quot;&gt;Wilayah Klampis, Kabupaten Bangkalan, Jawa Timur&lt;/div&gt;`)[0];
+                popup_920607b09b5f3949fc6eec1677d9b145.setContent(html_c9404c5d45223b799974e06fff287be9);
             
         
 
-        marker_700452ca5b842f90caf2eaad03e07355.bindPopup(popup_5df6164f4e3043c03f63e56f5a8ffa1e)
+        marker_922266a974865fa375196693071f5163.bindPopup(popup_920607b09b5f3949fc6eec1677d9b145)
         ;
 
         
     
     
-            marker_700452ca5b842f90caf2eaad03e07355.bindTooltip(
+            marker_922266a974865fa375196693071f5163.bindTooltip(
                 `&lt;div&gt;
                      Klampis
                  &lt;/div&gt;`,
@@ -2129,23 +2130,23 @@ SO2: 125 observasi
             );
         
     
-            var layer_control_b1b858ef772fff0ec5f4ca10eda14eaa_layers = {
+            var layer_control_769796bcd344f19a85bb660b261ed1d1_layers = {
                 base_layers : {
-                    &quot;openstreetmap&quot; : tile_layer_249d40989c6db460366a7bf60fbc5337,
+                    &quot;openstreetmap&quot; : tile_layer_60e2379b84578eb4a38240f1910351df,
                 },
                 overlays :  {
-                    &quot;Area of Interest (AOI) Klampis&quot; : geo_json_c62fcc632db8a4a10fab637d4b66b6c3,
+                    &quot;Area of Interest (AOI) Klampis&quot; : geo_json_1600a6e411465035957cecc3063d64c6,
                 },
             };
-            let layer_control_b1b858ef772fff0ec5f4ca10eda14eaa = L.control.layers(
-                layer_control_b1b858ef772fff0ec5f4ca10eda14eaa_layers.base_layers,
-                layer_control_b1b858ef772fff0ec5f4ca10eda14eaa_layers.overlays,
+            let layer_control_769796bcd344f19a85bb660b261ed1d1 = L.control.layers(
+                layer_control_769796bcd344f19a85bb660b261ed1d1_layers.base_layers,
+                layer_control_769796bcd344f19a85bb660b261ed1d1_layers.overlays,
                 {
   &quot;position&quot;: &quot;topright&quot;,
   &quot;collapsed&quot;: true,
   &quot;autoZIndex&quot;: true,
 }
-            ).addTo(map_3f0741233546a6dad2f9c9a04566b898);
+            ).addTo(map_3fea58e7292f47707a58c3fad61b09b5);
 
         
 &lt;/script&gt;
