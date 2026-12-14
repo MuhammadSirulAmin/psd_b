@@ -1,0 +1,7 @@
+services:
+  landcover-app:
+    build: .
+    container_name: landcover-classification
+    ports:
+      - "8056:8056"
+    restart: unless-stopped
